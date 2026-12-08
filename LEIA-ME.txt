@@ -1,0 +1,38 @@
+PORTFÓLIO PESSOAL - TÉCNICO DE SUPORTE INFORMÁTICO
+
+1. Abra a pasta no Visual Studio Code.
+2. O portfólio já está personalizado com o nome Gerson Santos Mange.
+3. Actualize as competências, projectos, horários e contactos para corresponderem à sua realidade.
+4. Abra o ficheiro index.html num navegador para visualizar o portfólio.
+5. Os quatro ficheiros HTML utilizam o mesmo ficheiro externo estilo.css.
+6. A sua fotografia pessoal está na pasta imagens com o nome minha-foto.jpeg.
+
+PUBLICAÇÃO NO GITHUB
+1. Crie uma conta em https://github.com/ (caso ainda não tenha).
+2. Crie um repositório novo, por exemplo: meu-portfolio.
+3. Carregue todos os ficheiros e a pasta imagens, mantendo a organização.
+4. Nas definições do repositório, abra Pages.
+5. Em Build and deployment, escolha Deploy from a branch, seleccione a branch main e a pasta /(root), e guarde.
+6. Aguarde a publicação e copie o endereço apresentado pelo GitHub Pages.
+
+NOTA: O formulário é apenas visual. Para receber mensagens reais, será necessário ligá-lo a um serviço de formulários ou backend.
+
+
+TAREFAS FINAIS QUE O FORMANDO DEVE FAZER
+- Abrir a pasta no Visual Studio Code e confirmar que todas as páginas abrem correctamente.
+- Publicar os ficheiros extraídos no GitHub e activar GitHub Pages.
+- Copiar e entregar ao professor o link público do site.
+- Imprimir as páginas do portfólio.
+- Confirmar que os dados, projectos, competências e horários correspondem à sua realidade.
+
+Os contactos pessoais estão apresentados na página Contacto, não na página inicial.
+Foi acrescentada a tag <hr> para separar secções do conteúdo.
+
+
+FORMATAÇÃO SOLICITADA
+- Fonte principal: Times New Roman.
+- Tamanho do texto principal: 12 pontos.
+- Espaçamento entre linhas: 1,5.
+- Parágrafos: alinhamento justificado.
+- Títulos mantêm tamanhos superiores para criar hierarquia visual profissional.
+- CSS inclui ajustes para telemóveis e uma folha de estilos para impressão.

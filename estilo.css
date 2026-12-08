@@ -1,0 +1,368 @@
+/* PORTFÓLIO PROFISSIONAL - Gerson Santos Mange
+   Texto principal: Times New Roman, 12 pt, espaçamento 1,5 e alinhamento justificado. */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 12pt;
+  line-height: 1.5;
+  color: #263445;
+  background: #eef3f8;
+  text-align: justify;
+}
+
+.container {
+  width: min(1080px, 92%);
+  margin: 0 auto;
+}
+
+/* Cabeçalho e navegação */
+.topo {
+  background: linear-gradient(135deg, #102b46, #174f73);
+  color: #ffffff;
+  text-align: center;
+  padding: 30px 0 20px;
+  border-bottom: 4px solid #2d8ac0;
+}
+
+.topo h1 {
+  margin: 0;
+  font-size: 27pt;
+  letter-spacing: 0.4px;
+  text-align: center;
+}
+
+.topo p {
+  margin: 5px 0 18px;
+  color: #dceaf4;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 17px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-align: center;
+  transition: background 0.2s ease;
+}
+
+nav a:hover,
+nav a.ativo {
+  background: #2784b8;
+}
+
+/* Conteúdo */
+main {
+  padding-top: 30px;
+  padding-bottom: 40px;
+}
+
+h2 {
+  color: #12304a;
+  font-size: 19pt;
+  line-height: 1.25;
+  margin-top: 0;
+  margin-bottom: 14px;
+  text-align: left;
+}
+
+h3 {
+  color: #174f73;
+  font-size: 14pt;
+  line-height: 1.3;
+  text-align: left;
+}
+
+p {
+  margin: 0 0 13px;
+  text-align: justify;
+}
+
+.apresentacao {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  gap: 32px;
+  align-items: center;
+  background: #ffffff;
+  padding: 32px;
+  border: 1px solid #d8e3ec;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(16, 43, 70, 0.08);
+}
+
+.perfil {
+  display: block;
+  width: 100%;
+  max-width: 230px;
+  max-height: 290px;
+  object-fit: cover;
+  object-position: center top;
+  border: 4px solid #e0edf5;
+  border-radius: 10px;
+  box-shadow: 0 5px 16px rgba(16, 43, 70, 0.15);
+}
+
+.destaque {
+  color: #2377a8;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-align: left;
+}
+
+.painel {
+  background: #ffffff;
+  margin: 23px 0;
+  padding: 27px;
+  border: 1px solid #d8e3ec;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(16, 43, 70, 0.06);
+}
+
+.botao,
+button {
+  display: inline-block;
+  border: 0;
+  border-radius: 6px;
+  background: #176b9b;
+  color: #ffffff;
+  padding: 10px 19px;
+  text-decoration: none;
+  cursor: pointer;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 12pt;
+  font-weight: bold;
+  text-align: center;
+}
+
+.botao:hover,
+button:hover {
+  background: #104b70;
+}
+
+/* Tabelas */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  background: #ffffff;
+  font-size: 12pt;
+}
+
+th,
+td {
+  border: 1px solid #b9cbd9;
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: #e2edf5;
+  color: #12304a;
+  font-weight: bold;
+  text-align: center;
+}
+
+tbody tr:nth-child(even) {
+  background: #f5f8fb;
+}
+
+.lista {
+  padding-left: 24px;
+}
+
+.lista li {
+  margin: 7px 0;
+  text-align: justify;
+}
+
+/* Cartões de projectos */
+.cartoes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.cartao {
+  background: #f5f9fc;
+  border: 1px solid #d7e4ed;
+  border-top: 4px solid #2377a8;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(16, 43, 70, 0.05);
+}
+
+.cartao h3 {
+  margin-top: 0;
+}
+
+.nota {
+  font-size: 11pt;
+  color: #5d6d7e;
+  font-style: italic;
+}
+
+.separador {
+  border: 0;
+  height: 1px;
+  background: #c8d8e5;
+  margin: 25px 0;
+}
+
+/* Formulário */
+form {
+  display: grid;
+  gap: 9px;
+  max-width: 680px;
+  margin-bottom: 23px;
+}
+
+label {
+  font-weight: bold;
+  text-align: left;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #bdcdda;
+  border-radius: 6px;
+  background: #fbfdff;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 12pt;
+  line-height: 1.5;
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid #8bc5e5;
+  border-color: #2377a8;
+}
+
+textarea {
+  resize: vertical;
+}
+
+a {
+  color: #176b9b;
+}
+
+footer {
+  background: #102b46;
+  color: #ffffff;
+  text-align: center;
+  padding: 17px;
+  border-top: 4px solid #2784b8;
+}
+
+footer p {
+  margin: 0;
+  text-align: center;
+}
+
+/* Adaptação para telemóveis */
+@media (max-width: 760px) {
+  .apresentacao {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 22px;
+  }
+
+  .perfil {
+    margin: 0 auto;
+    max-width: 180px;
+    max-height: 230px;
+  }
+
+  .cartoes {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    width: 94%;
+  }
+
+  .painel {
+    padding: 19px;
+  }
+
+  table {
+    font-size: 11pt;
+  }
+
+  th,
+  td {
+    padding: 7px;
+  }
+}
+
+/* Preparação para impressão das páginas */
+@media print {
+  body {
+    background: #ffffff;
+    color: #000000;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 12pt;
+    line-height: 1.5;
+    text-align: justify;
+  }
+
+  .container {
+    width: 100%;
+  }
+
+  .topo {
+    background: #ffffff !important;
+    color: #000000 !important;
+    border-bottom: 1px solid #000000;
+    padding: 12px 0;
+  }
+
+  .topo p {
+    color: #000000;
+  }
+
+  nav,
+  .botao,
+  button {
+    display: none !important;
+  }
+
+  .apresentacao,
+  .painel,
+  .cartao {
+    box-shadow: none;
+    border: 1px solid #cccccc;
+    break-inside: avoid;
+  }
+
+  a {
+    color: #000000;
+    text-decoration: none;
+  }
+
+  footer {
+    background: #ffffff !important;
+    color: #000000 !important;
+    border-top: 1px solid #000000;
+  }
+}
